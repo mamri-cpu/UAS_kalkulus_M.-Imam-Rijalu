@@ -1,0 +1,5 @@
+# Data sintetis (tanpa data pribadi). Contoh: laju data (Mbps) per jam.
+jam,laju_mbps
+0,10
+1,12
+2,15
