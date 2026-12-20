@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Jika Anda memakai karya ini, mohon sitasi sebagai berikut."
 title: "[Judul Proyek]"
 authors:
-  - family-names: "[Nama Belakang]"
-    given-names: "[Nama Depan]"
+  - family-names: "[Rijalu]"
+    given-names: "[M. Imam]"
 version: "1.0.0"
 date-released: "2026-01-01"
 license: MIT
