@@ -2,11 +2,11 @@
 
 [Satu kalimat: masalah apa yang dipecahkan program ini.]
 
-Proyek UAS Kalkulus, [Program Studi], [Nama Kampus], [Tahun].
+Proyek UAS Kalkulus, [Teknik Informatika], [STMIK ANTAR BANGSA], [2026].
 
-- Penulis: [Nama (NIM)]; untuk kelompok tulis semua anggota
+- Penulis: [M. Imam Rijalu (2610020)]; untuk kelompok tulis semua anggota
 - Jalur: [A perorangan atau B kelompok]
-- Dosen pengampu: [Nama]
+- Dosen pengampu: [Sigit Wijanarko S.Kom., M.Kom]
 
 ## Ringkasan
 
